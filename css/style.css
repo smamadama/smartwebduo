@@ -188,7 +188,7 @@ header .intro-text {
 }
 /* About Section */
 #about {
-	padding: 120px 0;
+	padding: 10px 0;
 	/* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#54d0dd+0,54d0dd+0,54d0dd+0,7fdce6+0,54d0dd+100 */
 	background: rgb(84,208,221); /* Old browsers */
 	background: -moz-linear-gradient(top, rgba(84,208,221,1) 0%, rgba(84,208,221,1) 0%, rgba(84,208,221,1) 0%, rgba(127,220,230,1) 0%, rgba(84,208,221,1) 100%); /* FF3.6-15 */
@@ -208,7 +208,7 @@ filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#54d0dd', end
 }
 /* Portfolio Section */
 #portfolio {
-	padding: 120px 0;
+	padding: 10px 0;
 	/* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#54d0dd+0,54d0dd+0,54d0dd+0,71777d+0,414a52+100 */
 	background: #E87E04; /* Old browsers */
 	background: -moz-linear-gradient(top, rgba(84,208,221,1) 0%, rgba(84,208,221,1) 0%, rgba(84,208,221,1) 0%, rgba(113,119,125,1) 0%, rgba(65,74,82,1) 100%); /* FF3.6-15 */
@@ -343,7 +343,7 @@ ol.type li a:hover {
 }
 /* Contact Section */
 #contact {
-	padding: 120px 0 60px 0;
+	padding: 10px 0 60px 0;
 	/* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#54d0dd+0,54d0dd+0,54d0dd+0,7fdce6+0,54d0dd+100 */
 	background: #E87E04; /* Old browsers */
 	background: #E87E04; /* FF3.6-15 */
@@ -489,3 +489,62 @@ a:focus, .btn:focus, .btn:active:focus, .btn.active:focus, .btn.focus, .btn:acti
 .portfolio-description p {
     color: #555;
 }
+<style>
+      .card {
+        border: none;
+        border-radius: 20px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+    
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+      }
+    
+      .card-img-top {
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+        height: 200px;
+        width: 327px;
+        object-fit: cover;
+      }
+    
+      .card-body {
+        padding: 1.5rem;
+      }
+    
+      .card-title {
+        font-size: 1.3rem;
+        font-weight: 600;
+      }
+    
+      .card-text {
+        color: #555;
+      }
+    
+      .custom-row {
+        display: flex;
+        gap: 30px; /* espace horizontal entre les cartes */
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding: 20px;
+        background-color: #e9ecef; /* couleur différente entre les cartes */
+        border-radius: 20px;
+      }
+    
+      .custom-col {
+        flex: 1;
+        min-width: 300px;
+        background-color: #e9ecef; /* même que le row pour garder l'effet */
+        padding: 10px; /* espace autour de la carte */
+        border-radius: 20px;
+      }
+    
+      .spacing-top {
+        height: 60px;
+        background-color: #dee2e6;
+        margin: 40px 0;
+        border-radius: 15px;
+      }
+    
